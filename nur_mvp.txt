@@ -1,0 +1,74 @@
+ONLINE COLLABORATIVE LEARNING ENVIRONMENT - MVP
+
+GOAL: Enable students to collaborate in real-time inside a shared
+learning space.
+
+CORE FEATURES:
+
+1.  ROOMS
+
+-   Create room
+-   Join room via code/link
+-   View members
+
+2.  DISCUSSION BOARD
+
+-   Post questions
+-   Reply to posts
+-   Like/upvote posts
+
+3.  RESOURCE SHARING
+
+-   Upload files (PDF, notes)
+-   View/download files
+-   Tag resources
+
+4.  VIDEO CONFERENCING (MVP)
+
+-   Use Google Meet or Jitsi link
+-   Store meeting link per room
+
+ARCHITECTURE:
+
+Frontend (React or HTML/CSS/JS) Backend (Flask / FastAPI) Database
+(SQLite / PostgreSQL) External (Jitsi / Meet)
+
+DATABASE DESIGN:
+
+Users: id, name, email
+
+Rooms: id, name, created_by
+
+RoomMembers: user_id, room_id
+
+Posts: id, room_id, user_id, content, timestamp
+
+Comments: id, post_id, user_id, content
+
+Resources: id, room_id, filename, file_url
+
+USER FLOW:
+
+1.  User logs in
+2.  Creates or joins room
+3.  Inside room:
+    -   View posts
+    -   View resources
+    -   Join meeting
+4.  User interacts:
+    -   Posts questions
+    -   Uploads files
+    -   Joins video call
+
+DEVELOPMENT PHASES:
+
+Phase 1: - Rooms system
+
+Phase 2: - Discussion board
+
+Phase 3: - File upload
+
+Phase 4: - Video integration
+
+NOTES: - Do NOT build video system from scratch - Keep UI simple at
+first - Focus on functionality over design

@@ -1,0 +1,754 @@
+========================================================================
+ECE MOCK BOARD EXAM: ELECTRONICS ENGINEERING
+Based on Professional Regulation Commission (PRC) Table of Specifications
+Total Items: 100
+========================================================================
+
+INSTRUCTIONS:
+1. This exam covers 9 major topics as per the ECE TOS.
+2. The questions range from Easy (Knowledge) to Difficult (Analysis/Evaluation).
+3. The Answer Key and Rationales are provided at the end of this file.
+
+========================================================================
+PART I: QUESTIONS
+========================================================================
+
+--- 1.0 DC Electrical Circuits (12 Items) ---
+
+1. [Easy] Which electrical quantity is defined as the rate of flow of electric charge through a cross-section of a conductor?
+   A. Voltage
+   B. Power
+   C. Current
+   D. Resistance
+
+2. [Easy] Kirchhoff’s Current Law (KCL) is a consequence of the law of conservation of:
+   A. Energy
+   B. Charge
+   C. Momentum
+   D. Mass
+
+3. [Easy] What is the unit of Conductance?
+   A. Ohms
+   B. Volts
+   C. Siemens
+   D. Henrys
+
+4. [Moderate] In a series-parallel resistive circuit, if one resistor in a parallel branch opens, what happens to the total equivalent resistance of the circuit?
+   A. It decreases.
+   B. It increases.
+   C. It remains the same.
+   D. It becomes zero.
+
+5. [Moderate] The Superposition Theorem is strictly applicable only to which type of circuits?
+   A. Non-linear circuits
+   B. Linear bilateral circuits
+   C. Unilateral circuits
+   D. Passive circuits only
+
+6. [Moderate] According to the Maximum Power Transfer Theorem, maximum power is transferred to the load when the load resistance is:
+   A. Zero
+   B. Infinite
+   C. Equal to the source internal resistance
+   D. Half the source internal resistance
+
+7. [Moderate] Which theorem allows a complex two-terminal network to be replaced by a single current source in parallel with a resistor?
+   A. Thevenin’s Theorem
+   B. Norton’s Theorem
+   C. Millman’s Theorem
+   D. Reciprocity Theorem
+
+8. [Difficult] In a DC transient RL circuit, at the exact instant the switch is closed (t=0+), how does the inductor behave assuming zero initial energy?
+   A. As a short circuit
+   B. As an open circuit
+   C. As a resistor of value R
+   D. As a voltage source
+
+9. [Difficult] What is the time constant of an RC circuit?
+   A. The time it takes for voltage to reach 50% of its final value.
+   B. The time it takes for voltage to reach 63.2% of its final value.
+   C. The time it takes for voltage to reach 100% of its final value.
+   D. The time it takes for current to reach 63.2% of its maximum.
+
+10. [Difficult] If you are solving a circuit using Nodal Analysis, which fundamental law are you primarily applying at each node?
+    A. KVL
+    B. KCL
+    C. Ohm's Law only
+    D. Faraday's Law
+
+11. [Difficult] Which component acts as an open circuit to DC at steady state?
+    A. Resistor
+    B. Inductor
+    C. Capacitor
+    D. Diode
+
+12. [Difficult] In a bridge circuit, if the galvanometer shows zero deflection, the bridge is said to be balanced. This implies that:
+    A. No current flows from the source.
+    B. The potential difference between the galvanometer terminals is zero.
+    C. All resistors have equal values.
+    D. The current through all resistors is identical.
+
+
+--- 2.0 AC Electrical Circuits (12 Items) ---
+
+13. [Easy] What is the reciprocal of Impedance?
+    A. Reactance
+    B. Susceptance
+    C. Admittance
+    D. Conductance
+
+14. [Easy] In a pure capacitive circuit, the current ______ the voltage by 90 degrees.
+    A. Lags
+    B. Leads
+    C. Is in phase with
+    D. Opposes
+
+15. [Easy] What is the RMS value of a sine wave with a peak voltage (Vm) of 100V?
+    A. 50 V
+    B. 63.7 V
+    C. 70.7 V
+    D. 141.4 V
+
+16. [Moderate] In an RLC series circuit, resonance occurs when:
+    A. Resistance equals Impedance.
+    B. Inductive Reactance equals Capacitive Reactance.
+    C. Current is minimum.
+    D. Power factor is zero.
+
+17. [Moderate] What is the Power Factor of a circuit where the Voltage and Current are in phase?
+    A. 0
+    B. 0.5
+    C. 1.0
+    D. Infinity
+
+18. [Moderate] In a parallel RLC circuit at resonance, the total impedance is:
+    A. Minimum
+    B. Maximum
+    C. Zero
+    D. Equal to the sum of reactances
+
+19. [Moderate] Real power is measured in Watts. What is Apparent Power measured in?
+    A. VAR (Volt-Ampere Reactive)
+    B. Joules
+    C. VA (Volt-Ampere)
+    D. Coulombs
+
+20. [Difficult] The Quality Factor (Q) of a series resonant circuit is defined as the ratio of:
+    A. Resistance to Reactance
+    B. Reactance to Resistance
+    C. Bandwidth to Resonant Frequency
+    D. Power to Voltage
+
+21. [Difficult] In Two-Port Network theory, the "Z-parameters" are also known as:
+    A. Short-circuit admittance parameters
+    B. Open-circuit impedance parameters
+    C. Transmission parameters
+    D. Hybrid parameters
+
+22. [Difficult] For a symmetric Two-Port network, which Z-parameter relationship holds true?
+    A. Z11 = Z22
+    B. Z12 = Z21
+    C. Z11 = Z12
+    D. Z21 = Z22
+
+23. [Difficult] What happens to the bandwidth of a resonant circuit if the resistance (R) is increased while keeping L and C constant?
+    A. Bandwidth decreases
+    B. Bandwidth increases
+    C. Bandwidth remains unchanged
+    D. Bandwidth becomes zero
+
+24. [Difficult] In the context of AC power transfer, maximum average power is transferred to a load impedance ZL when ZL is equal to:
+    A. The source impedance ZS
+    B. The magnitude of ZS
+    C. The complex conjugate of the source impedance ZS*
+    D. The resistive component of ZS
+
+
+--- 3.0 Electromagnetics (8 Items) ---
+
+25. [Easy] What is the unit of Magnetic Flux Density?
+    A. Weber
+    B. Tesla
+    C. Henry
+    D. Faraday
+
+26. [Easy] Which material property determines how easily a magnetic field can pass through it?
+    A. Permittivity
+    B. Conductivity
+    C. Permeability
+    D. Resistivity
+
+27. [Moderate] According to Faraday’s Law of Induction, the induced electromotive force (EMF) is proportional to:
+    A. The magnetic field strength.
+    B. The rate of change of magnetic flux.
+    C. The current in the coil.
+    D. The resistance of the wire.
+
+28. [Moderate] The phenomenon where high-frequency alternating current tends to flow only on the surface of a conductor is called:
+    A. Proximity Effect
+    B. Hall Effect
+    C. Skin Effect
+    D. Ferranti Effect
+
+29. [Moderate] What does the Poynting Vector represent?
+    A. The direction of the magnetic field.
+    B. The direction of the electric field.
+    C. The directional energy flux density (power flow) of an electromagnetic field.
+    D. The stored energy in a capacitor.
+
+30. [Difficult] In a transmission line, if the Voltage Standing Wave Ratio (VSWR) is 1, what does this indicate?
+    A. Total reflection of the wave.
+    B. The line is open-circuited.
+    C. The line is short-circuited.
+    D. The line is perfectly matched (no reflection).
+
+31. [Difficult] Which of Maxwell’s Equations effectively states that "There are no magnetic monopoles"?
+    A. Gauss’s Law for Electricity
+    B. Gauss’s Law for Magnetism
+    C. Faraday’s Law
+    D. Ampere’s Circuital Law
+
+32. [Difficult] What happens to the characteristic impedance of a transmission line if the spacing between the conductors is increased?
+    A. It increases.
+    B. It decreases.
+    C. It remains the same.
+    D. It oscillates.
+
+
+--- 4.0 Electronic Devices and Circuits (14 Items) ---
+
+33. [Easy] A semiconductor doped with pentavalent (group V) impurities is called:
+    A. P-type
+    B. N-type
+    C. Intrinsic
+    D. Insulator
+
+34. [Easy] What is the typical barrier potential for a Silicon diode at room temperature?
+    A. 0.3 V
+    B. 0.7 V
+    C. 1.2 V
+    D. 5.0 V
+
+35. [Easy] In a Bipolar Junction Transistor (BJT), which terminal is the most heavily doped?
+    A. Base
+    B. Collector
+    C. Emitter
+    D. Gate
+
+36. [Moderate] A Zener diode is designed to operate primarily in which region?
+    A. Forward Bias
+    B. Reverse Breakdown
+    C. Saturation
+    D. Cutoff
+
+37. [Moderate] Which transistor configuration provides a voltage gain of less than unity but high current gain?
+    A. Common Emitter
+    B. Common Base
+    C. Common Collector (Emitter Follower)
+    D. Common Source
+
+38. [Moderate] In a JFET, the gate-source junction is always biased in:
+    A. Forward Bias
+    B. Reverse Bias
+    C. Zero Bias
+    D. Saturation
+
+39. [Moderate] What is the main advantage of a Bridge Rectifier over a Center-Tapped Full Wave Rectifier?
+    A. It uses fewer diodes.
+    B. It has a lower ripple factor.
+    C. It does not require a center-tapped transformer.
+    D. It produces a higher frequency output.
+
+40. [Moderate] The "Early Effect" in a BJT refers to:
+    A. Base-width modulation due to varying collector-base voltage.
+    B. Thermal runaway.
+    C. Breakdown of the emitter junction.
+    D. Current leakage in the base.
+
+41. [Difficult] Which parameter relates the change in drain current to the change in gate-source voltage in a FET (Id vs Vgs)?
+    A. Amplification Factor (mu)
+    B. Transconductance (gm)
+    C. Drain Resistance (rd)
+    D. Pinch-off Voltage (Vp)
+
+42. [Difficult] In a voltage regulator circuit, what is the purpose of a series-pass transistor?
+    A. To provide a reference voltage.
+    B. To control the amount of current delivered to the load to maintain voltage.
+    C. To rectify the AC input.
+    D. To filter ripple voltage.
+
+43. [Difficult] What is "Thermal Runaway" in a BJT?
+    A. The transistor cools down as current increases.
+    B. A self-destructive cycle where heat increases leakage current, which increases heat.
+    C. The breakdown of the oxide layer.
+    D. The loss of beta at high frequencies.
+
+44. [Difficult] For a MOSFET, the "Threshold Voltage" (Vth) is the voltage required to:
+    A. Break down the oxide layer.
+    B. Create a conducting channel between source and drain.
+    C. Pinch off the channel.
+    D. Forward bias the body diode.
+
+45. [Difficult] A clamper circuit is used to:
+    A. Remove peaks of a signal (Clip).
+    B. Shift the DC level of a signal.
+    C. Rectify a signal.
+    D. Amplify a signal.
+
+46. [Difficult] In small-signal analysis, a DC voltage source is equivalent to:
+    A. An open circuit.
+    B. A short circuit to ground.
+    C. A resistor.
+    D. A current source.
+
+
+--- 5.0 Electronic Circuit Analysis and Design (14 Items) ---
+
+47. [Easy] An ideal Operational Amplifier (Op-Amp) has an input impedance of:
+    A. Zero
+    B. 50 Ohms
+    C. 600 Ohms
+    D. Infinity
+
+48. [Easy] What is the phase shift introduced by an ideal inverting amplifier?
+    A. 0 degrees
+    B. 90 degrees
+    C. 180 degrees
+    D. 270 degrees
+
+49. [Moderate] What is the primary purpose of a "Cascode" amplifier configuration?
+    A. To increase input impedance.
+    B. To increase output power.
+    C. To reduce the Miller Effect and increase bandwidth.
+    D. To lower the gain.
+
+50. [Moderate] A "Current Mirror" is primarily used in Integrated Circuits to:
+    A. Invert current direction.
+    B. Act as a stable current source or active load.
+    C. Mirror the voltage to the output.
+    D. Amplify power.
+
+51. [Moderate] Common-Mode Rejection Ratio (CMRR) is the ratio of:
+    A. Differential gain to Common-mode gain.
+    B. Common-mode gain to Differential gain.
+    C. Input impedance to Output impedance.
+    D. Output voltage to Input voltage.
+
+52. [Moderate] Which class of amplifier conducts for the entire 360 degrees of the input cycle?
+    A. Class A
+    B. Class B
+    C. Class C
+    D. Class D
+
+53. [Moderate] Positive feedback is primarily used in:
+    A. Stable amplifiers.
+    B. Oscillators.
+    C. Active Filters.
+    D. Voltage Regulators.
+
+54. [Difficult] What is the Slew Rate of an Op-Amp?
+    A. The maximum voltage gain.
+    B. The maximum rate of change of the output voltage.
+    C. The frequency where gain drops to 1.
+    D. The input offset voltage drift.
+
+55. [Difficult] The Barkhausen criterion for oscillation states that the loop gain (AB) must be:
+    A. 0
+    B. Less than 1
+    C. Equal to 1 (magnitude) with 0 or 360 phase shift.
+    D. Infinite.
+
+56. [Difficult] A Differential Amplifier amplifies:
+    A. The sum of the input voltages.
+    B. The difference between the two input voltages.
+    C. The average of the input voltages.
+    D. Only the AC component of the first input.
+
+57. [Difficult] In a frequency response curve (Bode Plot), the "Corner Frequency" or "Cut-off Frequency" is where the gain drops by:
+    A. 1 dB
+    B. 3 dB
+    C. 10 dB
+    D. 20 dB
+
+58. [Difficult] Which oscillator topology uses a split capacitor tank circuit?
+    A. Hartley
+    B. Colpitts
+    C. Wien Bridge
+    D. Phase Shift
+
+59. [Difficult] Why is a Class B amplifier subject to "Crossover Distortion"?
+    A. Because of the high heat generation.
+    B. Because of the dead zone where neither transistor is conducting near the zero crossing.
+    C. Because the transistors are always on.
+    D. Because of saturation clipping.
+
+60. [Difficult] To design a Low Pass Filter using an Op-Amp, the capacitor is placed:
+    A. In series with the input resistor.
+    B. In parallel with the feedback resistor.
+    C. In series with the feedback resistor.
+    D. Between the non-inverting input and ground.
+
+
+--- 6.0 Electronic Systems and Design (8 Items) ---
+
+61. [Easy] Which device is a four-layer (PNPN) semiconductor that acts as a latch?
+    A. Transistor
+    B. SCR (Silicon Controlled Rectifier)
+    C. Diode
+    D. FET
+
+62. [Easy] What is the main difference between an SCR and a TRIAC?
+    A. SCR is unidirectional; TRIAC is bidirectional.
+    B. SCR handles AC; TRIAC handles DC.
+    C. SCR has 3 terminals; TRIAC has 2.
+    D. SCR is voltage controlled; TRIAC is light controlled.
+
+63. [Moderate] An Optocoupler (or Optoisolator) is used to:
+    A. Amplify light signals.
+    B. Convert solar energy to electricity.
+    C. Electrical isolate two circuits using light.
+    D. Display numbers on a screen.
+
+64. [Moderate] Which transducer converts temperature changes into resistance changes?
+    A. Thermocouple
+    B. Piezoelectric crystal
+    C. Thermistor
+    D. Photodiode
+
+65. [Moderate] In a PLC (Programmable Logic Controller), the programming language that resembles electrical relay schematics is called:
+    A. C++
+    B. Assembly
+    C. Ladder Logic
+    D. Python
+
+66. [Difficult] A DIAC is often used in conjunction with a TRIAC to:
+    A. Rectify the output.
+    B. Trigger the TRIAC symmetrically and stabilize the firing angle.
+    C. Cool the TRIAC.
+    D. Increase the voltage rating.
+
+67. [Difficult] In Building Management Systems (BMS), which open standard protocol is commonly used for lighting and HVAC control?
+    A. USB
+    B. BACnet or KNX
+    C. HTML
+    D. SATA
+
+68. [Difficult] A Hall Effect sensor is primarily used to detect:
+    A. Temperature
+    B. Humidity
+    C. Magnetic Fields
+    D. Sound pressure
+
+
+--- 7.0 Logic Circuits and Switching Theory (12 Items) ---
+
+69. [Easy] Which logic gate outputs a '1' only if both inputs are '1'?
+    A. OR
+    B. NAND
+    C. AND
+    D. XOR
+
+70. [Easy] De Morgan’s Theorem states that the complement of a product (NAND) is equal to:
+    A. The product of the complements.
+    B. The sum of the complements.
+    C. The sum of the inputs.
+    D. The product of the inputs.
+
+71. [Easy] What is the radix of the Hexadecimal number system?
+    A. 2
+    B. 8
+    C. 10
+    D. 16
+
+72. [Moderate] A Flip-Flop is a bistable multivibrator that can store:
+    A. 1 byte of data
+    B. 1 bit of data
+    C. 4 bits of data
+    D. An analog voltage
+
+73. [Moderate] In a Karnaugh Map, grouping four adjacent '1's eliminates how many variables from the term?
+    A. 1
+    B. 2
+    C. 3
+    D. 4
+
+74. [Moderate] Which type of Flip-Flop has a "Toggle" condition when both inputs are High?
+    A. SR Flip-Flop
+    B. D Flip-Flop
+    C. JK Flip-Flop
+    D. Latch
+
+75. [Moderate] A "Race Condition" in an asynchronous circuit occurs when:
+    A. The clock is too fast.
+    B. The output depends on the sequence or timing of uncontrollable events (signals arriving at different times).
+    C. The power supply fails.
+    D. The inputs are all zero.
+
+76. [Difficult] What distinguishes a Synchronous Counter from an Asynchronous (Ripple) Counter?
+    A. Synchronous counters use less power.
+    B. In Synchronous counters, all flip-flops are clocked simultaneously by the same clock pulse.
+    C. Asynchronous counters are faster.
+    D. Synchronous counters cannot count down.
+
+77. [Difficult] A Multiplexer (MUX) is often described as a:
+    A. Data Distributor
+    B. Data Selector
+    C. Decoder
+    D. Encoder
+
+78. [Difficult] What is the main characteristic of an Algorithmic State Machine (ASM) chart?
+    A. It represents analog signal flow.
+    B. It is a flowchart-like representation of the state transitions and outputs of a digital system.
+    C. It replaces the truth table for combinational logic.
+    D. It is used only for asynchronous circuits.
+
+79. [Difficult] In a sequential circuit, if the output depends on both the current state and the current inputs, it is a:
+    A. Moore Machine
+    B. Mealy Machine
+    C. Turing Machine
+    D. Combinational Machine
+
+80. [Difficult] A Ring Counter with N flip-flops has how many valid states?
+    A. 2^N
+    B. N
+    C. 2N
+    D. N-1
+
+
+--- 8.0 Microprocessor & Microcontroller Systems (12 Items) ---
+
+81. [Easy] The "Brain" of the computer that performs arithmetic and logical operations is the:
+    A. RAM
+    B. HDD
+    C. CPU (ALU + CU)
+    D. PSU
+
+82. [Easy] Which bus is bidirectional?
+    A. Address Bus
+    B. Data Bus
+    C. Control Bus (typically)
+    D. Power Bus
+
+83. [Easy] What does "volatile" memory mean?
+    A. It explodes under heat.
+    B. It loses data when power is removed.
+    C. It cannot be written to.
+    D. It is magnetic.
+
+84. [Moderate] The Von Neumann architecture is characterized by:
+    A. Separate memories for data and instructions.
+    B. Shared memory and bus for both data and instructions.
+    C. No memory.
+    D. Analog processing.
+
+85. [Moderate] In Assembly language, a "Mnemonic" represents:
+    A. A memory address.
+    B. A machine code opcode in human-readable form.
+    C. A data variable.
+    D. A hardware pin.
+
+86. [Moderate] What is the function of the Program Counter (PC) register?
+    A. It counts the number of programs running.
+    B. It holds the address of the next instruction to be fetched.
+    C. It stores the result of calculations.
+    D. It holds the current instruction.
+
+87. [Moderate] An "Interrupt" causes the microprocessor to:
+    A. Shut down.
+    B. Pause the current program and execute an Interrupt Service Routine (ISR).
+    C. Reset the clock.
+    D. Clear the cache.
+
+88. [Difficult] What is "Pipelining" in microprocessor architecture?
+    A. Connecting multiple processors in parallel.
+    B. Overlapping the execution steps (Fetch, Decode, Execute) of instructions to increase throughput.
+    C. Using water cooling.
+    D. Sending data serially.
+
+89. [Difficult] Direct Memory Access (DMA) allows:
+    A. The CPU to run faster.
+    B. Peripherals to transfer data directly to/from memory without CPU intervention.
+    C. Memory to repair itself.
+    D. Software to access hardware directly.
+
+90. [Difficult] Which addressing mode uses the operand itself in the instruction (e.g., MOV A, #55H)?
+    A. Direct Addressing
+    B. Indirect Addressing
+    C. Immediate Addressing
+    D. Register Addressing
+
+91. [Difficult] A microcontroller differs from a microprocessor primarily because:
+    A. It is faster.
+    B. It has CPU, RAM, ROM, and I/O peripherals integrated on a single chip.
+    C. It requires external memory to function.
+    D. It consumes more power.
+
+92. [Difficult] In a Stack operation, "PUSH" does what?
+    A. Retrieves data from the stack.
+    B. Stores data onto the top of the stack and decrements/increments the Stack Pointer.
+    C. Clears the stack.
+    D. Jumps to a subroutine.
+
+
+--- 9.0 Feedback and Control Systems (8 Items) ---
+
+93. [Easy] A system where the output has no effect on the control action is called:
+    A. Closed-loop system
+    B. Open-loop system
+    C. Feedback system
+    D. Adaptive system
+
+94. [Easy] The difference between the Set Point (Desired Output) and the Actual Output is called:
+    A. Gain
+    B. Feedback factor
+    C. Error Signal
+    D. Transfer Function
+
+95. [Moderate] The Transfer Function of a Linear Time-Invariant (LTI) system is defined as the:
+    A. Ratio of Input to Output in time domain.
+    B. Ratio of Laplace transform of Output to Laplace transform of Input, with zero initial conditions.
+    C. Product of Input and Output.
+    D. Fourier transform of the Error.
+
+96. [Moderate] In a Signal Flow Graph, a junction where signals are summed is called a:
+    A. Branch
+    B. Node
+    C. Loop
+    D. Sink
+
+97. [Moderate] A system is said to be "Stable" if:
+    A. Its output oscillates indefinitely.
+    B. Its bounded input results in a bounded output (BIBO).
+    C. It has positive feedback.
+    D. Its gain is infinite.
+
+98. [Difficult] According to the Routh-Hurwitz stability criterion, a system is unstable if:
+    A. There are sign changes in the first column of the Routh array.
+    B. All coefficients are positive.
+    C. The roots are on the left hand of the s-plane.
+    D. The gain is less than 1.
+
+99. [Difficult] In the Root Locus method, the branches start at the open-loop ______ and end at the open-loop ______.
+    A. Zeros; Poles
+    B. Poles; Zeros
+    C. Origins; Infinity
+    D. Real axis; Imaginary axis
+
+100. [Difficult] The "Gain Margin" is the amount of gain increase required to make the system:
+     A. Faster
+     B. Marginally stable (oscillate).
+     C. Overdamped.
+     D. Error-free.
+
+
+========================================================================
+PART II: ANSWER KEY & RATIONALES
+========================================================================
+
+1.  C | Current. Definition of electric current (I = dQ/dt).
+2.  B | Charge. KCL states that the sum of currents entering a node equals the sum leaving. Charge cannot be created or destroyed at a node.
+3.  C | Siemens. Conductance is the reciprocal of resistance (1/Ohms), unit is Siemens (S).
+4.  B | It increases. Removing a parallel path reduces the total conductance, thereby increasing the total resistance.
+5.  B | Linear bilateral circuits. Superposition requires linearity (y = mx) and bilateral components.
+6.  C | Equal to the source internal resistance. RL = Rth is the condition for Max Power Transfer.
+7.  B | Norton’s Theorem. Norton converts a circuit to a current source in parallel with resistance.
+8.  B | As an open circuit. An inductor opposes change in current. Since current cannot change instantly from 0, it acts as an open circuit at t=0.
+9.  B | 63.2% of its final value. Standard definition of tau = RC.
+10. B | KCL. Nodal analysis is based on applying Kirchhoff's Current Law at every essential node.
+11. C | Capacitor. Xc = 1/(2*pi*f*C). At DC, f=0, so Xc is infinite (Open Circuit).
+12. B | Potential difference is zero. No current flows through the galvanometer because the potential at both connection points is identical.
+
+13. C | Admittance. Admittance (Y) is the reciprocal of Impedance (Z).
+14. B | Leads. In a capacitor, current leads voltage by 90 degrees ("ICE").
+15. C | 70.7 V. Vrms = Vpeak * 0.707.
+16. B | Inductive Reactance equals Capacitive Reactance. Resonance condition is XL = XC.
+17. C | 1.0. If V and I are in phase, theta = 0. Power Factor = cos(0) = 1.
+18. B | Maximum. In parallel resonance, the tank circuit prevents current flow from the source, creating maximum impedance (dynamic resistance).
+19. C | VA (Volt-Ampere). Apparent power is S = V * I.
+20. B | Reactance to Resistance. Q = XL / R. It measures the selectivity/sharpness of resonance.
+21. B | Open-circuit impedance parameters. Z-parameters are found by open-circuiting ports (I=0).
+22. B | Z12 = Z21. This is the condition for a Reciprocal (passive) network.
+23. B | Bandwidth increases. BW = fr / Q. Since Q = XL / R, increasing R decreases Q. Decreasing Q increases Bandwidth.
+24. C | Complex conjugate of ZS. This cancels out the reactance part to maximize real power transfer.
+
+25. B | Tesla. Flux is Weber; Flux Density (B) is Tesla (Wb/m^2).
+26. C | Permeability. Measure of the ability of a material to support the formation of a magnetic field.
+27. B | Rate of change of magnetic flux. EMF = -N (dPhi/dt).
+28. C | Skin Effect. AC current density is highest near the surface due to self-inductance effects.
+29. C | Directional energy flux density. P = E x H. It shows the direction and magnitude of power flow.
+30. D | The line is perfectly matched. VSWR = 1 means no reflected wave (Vmax = Vmin).
+31. B | Gauss’s Law for Magnetism. Div(B) = 0. No isolated north or south poles.
+32. A | It increases. Characteristic impedance Z0 is proportional to ln(D/r). Increasing spacing D increases Z0.
+
+33. B | N-type. Pentavalent atoms (5 valence electrons) add free electrons.
+34. B | 0.7 V. Silicon is ~0.7V, Germanium is ~0.3V.
+35. C | Emitter. The emitter is heavily doped to inject a large number of charge carriers.
+36. B | Reverse Breakdown. Zener diodes maintain constant voltage in the reverse breakdown region.
+37. C | Common Collector. Voltage gain approx 1, high current gain, high input Z.
+38. B | Reverse Bias. To prevent current from flowing into the gate and to control the depletion width.
+39. C | No center-tapped transformer. This makes the transformer cheaper and smaller.
+40. A | Base-width modulation. Variation in VCB changes the effective width of the base, affecting IC.
+41. B | Transconductance (gm). gm = dId / dVgs. It represents the gain of the FET.
+42. B | To control the amount of current. It acts as a variable resistor controlled by the feedback loop.
+43. B | Self-destructive cycle. Higher T -> Higher leakage -> Higher current -> Higher T.
+44. B | Create a conducting channel. Below Vth, the MOSFET is off.
+45. B | Shift the DC level. Clampers add a DC offset to an AC signal.
+46. B | A short circuit to ground. DC sources have 0V AC component and 0 internal impedance.
+
+47. D | Infinity. Ideal Op-Amps draw no input current.
+48. C | 180 degrees. Inverting amplifiers invert the polarity of the signal.
+49. C | Reduce Miller Effect. Cascode minimizes the capacitive feedback path from output to input.
+50. B | Act as a stable current source/active load. Copies a reference current to other parts of the IC.
+51. A | Differential gain to Common-mode gain. Ideally infinite.
+52. A | Class A. The active device is biased to conduct for the full cycle.
+53. B | Oscillators. Regenerative (positive) feedback is required to sustain oscillations.
+54. B | Max rate of change of output voltage. Measured in V/us.
+55. C | Equal to 1 (magnitude). Loop gain of 1 with 0/360 phase shift sustains oscillation.
+56. B | The difference between the two input voltages. Vout = Ad(V1 - V2).
+57. B | 3 dB. This corresponds to the half-power point (0.707 of max voltage).
+58. B | Colpitts. Colpitts uses a capacitive divider. Hartley uses an inductive divider.
+59. B | Dead zone. Silicon transistors need 0.7V to turn on. Near 0V, both transistors are off.
+60. B | In parallel with the feedback resistor. At high frequencies, the capacitor shorts the feedback resistor, reducing gain.
+
+61. B | SCR. Silicon Controlled Rectifier is a 4-layer PNPN device that latches on.
+62. A | SCR is unidirectional; TRIAC is bidirectional. TRIAC can conduct in both directions.
+63. C | Electrical isolate two circuits using light. Prevents high voltage spikes from damaging low voltage logic.
+64. C | Thermistor. Resistance changes with temperature.
+65. C | Ladder Logic. Designed to look like relay logic schematics.
+66. B | Trigger the TRIAC symmetrically. DIACs ensure sharp trigger pulses.
+67. B | BACnet or KNX. Standard protocols for building automation.
+68. C | Magnetic Fields. Hall effect generates voltage perpendicular to current flow in a magnetic field.
+
+69. C | AND. Logic definition of AND.
+70. B | The sum of the complements. (AB)' = A' + B'.
+71. D | 16. Hexadecimal is base-16.
+72. B | 1 bit of data. A flip-flop has two states (0 or 1).
+73. B | 2. Grouping 4 (2^2) cells eliminates 2 variables.
+74. C | JK Flip-Flop. When J=1, K=1, the output toggles.
+75. B | Output depends on sequence/timing. Caused by varying propagation delays.
+76. B | All flip-flops are clocked simultaneously. Ripple counters clock the next stage with the output of the previous.
+77. B | Data Selector. Selects one of many inputs to forward to a single output.
+78. B | Flowchart-like representation. Used for designing Finite State Machines.
+79. B | Mealy Machine. Output depends on State AND Input.
+80. B | N. A ring counter passes a single '1' around. 4 bits = 4 states.
+
+81. C | CPU. The Central Processing Unit.
+82. B | Data Bus. Data flows to and from the CPU (Read/Write).
+83. B | Loses data when power is removed. Example: RAM.
+84. B | Shared memory and bus. Data and instructions compete for the bus.
+85. B | Machine code opcode in human-readable form. E.g., MOV.
+86. B | Holds address of next instruction. Keeps track of where the CPU is in the code.
+87. B | Pause current program and execute ISR. Hardware mechanism to handle asynchronous events.
+88. B | Overlapping the execution steps. Increases throughput.
+89. B | Peripherals transfer data directly. Frees up the CPU.
+90. C | Immediate Addressing. The data is provided in the instruction line.
+91. B | Integrated on a single chip. System on a Chip for control applications.
+92. B | Stores data onto stack. Decrements/increments the Stack Pointer.
+
+93. B | Open-loop system. No feedback mechanism.
+94. C | Error Signal. Error = Set Point - Measured Process Variable.
+95. B | Ratio of Laplace transforms. H(s) = Y(s) / X(s) with zero initial conditions.
+96. B | Node. Represents a variable.
+97. B | Bounded input results in bounded output. BIBO Stability.
+98. A | Sign changes in the first column. Number of sign changes equals number of unstable poles.
+99. B | Poles; Zeros. Root locus starts at Poles (K=0) and ends at Zeros (K=inf).
+100. B | Marginally stable. Gain Margin is the safety buffer before oscillation.

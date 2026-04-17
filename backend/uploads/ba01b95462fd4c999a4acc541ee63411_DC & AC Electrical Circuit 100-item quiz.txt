@@ -1,0 +1,639 @@
+100-ITEM MCQ REVIEWER: AC & DC ELECTRICAL CIRCUITS
+Based on 2026 Electronics Engineering Table of Specifications (Sections 1.0 & 2.0)
+Topics: DC Circuits, Mesh/Node Analysis, Network Theorems, AC Phasors, Resonance, Power
+
+---
+PART 1: DC ELECTRICAL CIRCUITS (TOS 1.0)
+---
+
+1. Which of the following determines the resistance of a conductor?
+   A. Voltage applied
+   B. Current passing through it
+   C. Geometric dimensions and material properties
+   D. Electric field intensity
+
+2. A wire has a resistance of 10 Ohms. If it is stretched to twice its original length while maintaining constant volume, what is the new resistance?
+   A. 20 Ohms
+   B. 40 Ohms
+   C. 10 Ohms
+   D. 5 Ohms
+
+3. In a series circuit, which parameter remains constant across all components?
+   A. Voltage
+   B. Power
+   C. Current
+   D. Resistance
+
+4. Kirchhoff’s Current Law (KCL) is a consequence of the conservation of:
+   A. Energy
+   B. Charge
+   C. Momentum
+   D. Mass
+
+5. Kirchhoff’s Voltage Law (KVL) states that the algebraic sum of voltages around a closed loop is:
+   A. Equal to the source voltage
+   B. Equal to the current
+   C. Zero
+   D. Infinite
+
+6. Three resistors of 2 Ohms, 3 Ohms, and 6 Ohms are connected in parallel. What is the equivalent resistance?
+   A. 11 Ohms
+   B. 1 Ohm
+   C. 0.5 Ohms
+   D. 6 Ohms
+
+7. A node in a circuit is defined as:
+   A. A closed path
+   B. A junction where two or more circuit elements meet
+   C. A single loop
+   D. The ground reference
+
+8. In Mesh Analysis, we apply _____ to find unknown currents.
+   A. KCL
+   B. KVL
+   C. Ohm’s Law only
+   D. Thevenin’s Theorem
+
+9. In Nodal Analysis, we apply _____ to find unknown node voltages.
+   A. KCL
+   B. KVL
+   C. Superposition
+   D. Norton’s Theorem
+
+10. An ideal voltage source has an internal resistance of:
+    A. Infinity
+    B. Zero
+    C. 1 kOhm
+    D. Variable
+
+11. An ideal current source has an internal resistance of:
+    A. Infinity
+    B. Zero
+    C. 1 Ohm
+    D. Negative
+
+12. Calculate the voltage drop across a 50 Ohm resistor if the current flowing through it is 200 mA.
+    A. 100 V
+    B. 10 V
+    C. 250 V
+    D. 1 V
+
+13. Which theorem states that a linear two-terminal circuit can be replaced by an equivalent voltage source in series with a resistor?
+    A. Norton’s Theorem
+    B. Thevenin’s Theorem
+    C. Superposition Theorem
+    D. Millman’s Theorem
+
+14. To calculate the Thevenin equivalent resistance (Rth), independent voltage sources are replaced by _____ and independent current sources by _____.
+    A. Open circuits; Short circuits
+    B. Short circuits; Open circuits
+    C. Open circuits; Open circuits
+    D. Short circuits; Short circuits
+
+15. Norton’s Theorem replaces a circuit with:
+    A. A voltage source in parallel with a resistor
+    B. A current source in series with a resistor
+    C. A current source in parallel with a resistor
+    D. A voltage source in series with a resistor
+
+16. For Maximum Power Transfer to occur in a DC circuit, the load resistance (RL) must be:
+    A. Equal to the source resistance (RS)
+    B. Half of the source resistance
+    C. Zero
+    D. Infinite
+
+17. If the Thevenin voltage is 10V and the Thevenin resistance is 5 Ohms, what is the maximum power that can be transferred to a load?
+    A. 20 W
+    B. 5 W
+    C. 10 W
+    D. 50 W
+
+18. The Superposition Theorem is only applicable to circuits that are:
+    A. Non-linear
+    B. Linear
+    C. Unilateral
+    D. Passive only
+
+19. In a Delta-to-Wye conversion, the resistance of a Wye branch is equal to the product of the two adjacent Delta resistors divided by:
+    A. The difference of the Delta resistors
+    B. The sum of all three Delta resistors
+    C. The largest Delta resistor
+    D. The smallest Delta resistor
+
+20. A 12V battery is connected to a circuit. If the terminal voltage drops to 10V when a 2A current is drawn, what is the internal resistance?
+    A. 1 Ohm
+    B. 0.5 Ohm
+    C. 2 Ohms
+    D. 5 Ohms
+
+21. The time constant of an RC circuit is given by:
+    A. R/C
+    B. 1/(RC)
+    C. RC
+    D. C/R
+
+22. The time constant of an RL circuit is given by:
+    A. L/R
+    B. RL
+    C. R/L
+    D. 1/(RL)
+
+23. At t = 0 (instant of switching), an uncharged capacitor acts as a(n):
+    A. Open circuit
+    B. Short circuit
+    C. Voltage source
+    D. Resistor
+
+24. At steady state (t = infinity), an inductor acts as a(n):
+    A. Open circuit
+    B. Short circuit
+    C. Current source
+    D. Capacitor
+
+25. A 100 uF capacitor is connected to a 1 kOhm resistor. What is the time constant?
+    A. 100 ms
+    B. 10 ms
+    C. 1 s
+    D. 0.1 ms
+
+26. After one time constant (tau), a charging capacitor reaches approximately _____ of its final voltage.
+    A. 36.8%
+    B. 50%
+    C. 63.2%
+    D. 99%
+
+27. Millman’s Theorem is most useful for:
+    A. Solving circuits with multiple parallel voltage sources
+    B. Solving series circuits
+    C. Calculating power in non-linear circuits
+    D. Analyzing transient response
+
+28. What is the conductance of a 10 Ohm resistor?
+    A. 10 S
+    B. 0.1 S
+    C. 1 S
+    D. 100 S
+
+29. Two 10V sources are connected in parallel with the same polarity. The total voltage is:
+    A. 20V
+    B. 10V
+    C. 0V
+    D. 5V
+
+30. Temperature coefficient of resistance for most metals (like Copper) is:
+    A. Positive
+    B. Negative
+    C. Zero
+    D. Infinite
+
+31. In a bridge circuit, if the bridge is balanced, the current through the central element (galvanometer) is:
+    A. Maximum
+    B. Minimum
+    C. Zero
+    D. Equal to the source current
+
+32. A 100W, 120V lamp has a resistance of:
+    A. 1.2 Ohms
+    B. 144 Ohms
+    C. 120 Ohms
+    D. 100 Ohms
+
+33. The Reciprocity Theorem is valid for:
+    A. Bilateral linear networks
+    B. Networks with dependent sources
+    C. Networks with diodes
+    D. Thermal circuits only
+
+34. Specific resistance (Resistivity) depends on:
+    A. Length of wire
+    B. Cross-sectional area
+    C. Material nature
+    D. All of the above
+
+35. Energy stored in a capacitor is given by:
+    A. CV^2
+    B. 1/2 CV^2
+    C. 1/2 C^2V
+    D. QV
+
+36. Energy stored in an inductor is given by:
+    A. 1/2 LI^2
+    B. LI^2
+    C. 1/2 L^2I
+    D. VI
+
+37. Determine the voltage Vx using KVL if the loop voltages are +10V, -Vx, -2V = 0.
+    A. 12V
+    B. 8V
+    C. -8V
+    D. 5V
+
+38. Transient response occurs:
+    A. Only in resistive circuits
+    B. When circuit conditions stay constant
+    C. Whenever equilibrium is disturbed (switching)
+    D. Only at t = infinity
+
+39. In an RL circuit decaying transient, the current decreases:
+    A. Linearly
+    B. Exponentially
+    C. Logarithmically
+    D. Sinusoidally
+
+40. How many equations are required for Mesh Analysis if a circuit has B branches and N nodes?
+    A. B - N + 1
+    B. N - 1
+    C. B + N
+    D. B
+
+41. How many equations are required for Nodal Analysis if a circuit has N nodes?
+    A. N
+    B. N - 1
+    C. N + 1
+    D. 2N
+
+42. A "supermesh" is formed when:
+    A. A current source exists between two meshes
+    B. A voltage source exists between two meshes
+    C. Two voltage sources are in parallel
+    D. A resistor is open
+
+43. A "supernode" is formed when:
+    A. A current source is between two non-reference nodes
+    B. A voltage source is between two non-reference nodes
+    C. A capacitor is shorted
+    D. The ground node is removed
+
+44. Which device opposes a change in voltage?
+    A. Resistor
+    B. Inductor
+    C. Capacitor
+    D. Diode
+
+45. Which device opposes a change in current?
+    A. Resistor
+    B. Inductor
+    C. Capacitor
+    D. Transistor
+
+46. Given a source V = 20V, R1 = 10 Ohms, R2 = 10 Ohms in series. What is the power dissipated by R1?
+    A. 20 W
+    B. 10 W
+    C. 40 W
+    D. 5 W
+
+47. Compensation Theorem is applicable to calculate:
+    A. Change in current due to change in resistance branch
+    B. Power factor
+    C. Resonance frequency
+    D. Transient time
+
+48. Tellegen’s Theorem is based on:
+    A. Conservation of Power
+    B. Conservation of Charge
+    C. Ohm's Law
+    D. Entropy
+
+49. If two capacitors, 10 uF and 20 uF, are in series, the equivalent capacitance is:
+    A. 30 uF
+    B. 10 uF
+    C. 6.67 uF
+    D. 200 uF
+
+50. If two inductors, 4H and 4H, are in parallel (no mutual coupling), the equivalent inductance is:
+    A. 8H
+    B. 2H
+    C. 4H
+    D. 16H
+
+---
+PART 2: AC ELECTRICAL CIRCUITS (TOS 2.0)
+---
+
+51. The form factor of a pure sinusoidal wave is:
+    A. 1.11
+    B. 1.414
+    C. 0.707
+    D. 0.637
+
+52. The RMS value of a sine wave with peak voltage Vm is:
+    A. 0.637 Vm
+    B. 0.707 Vm
+    C. 0.5 Vm
+    D. 1.414 Vm
+
+53. For a frequency of 60 Hz, the angular frequency (omega) is approximately:
+    A. 60 rad/s
+    B. 120 rad/s
+    C. 314 rad/s
+    D. 377 rad/s
+
+54. In a pure capacitive circuit, the current _____ the voltage by 90 degrees.
+    A. Lags
+    B. Leads
+    C. Is in phase with
+    D. Opposes
+
+55. In a pure inductive circuit, the current _____ the voltage by 90 degrees.
+    A. Lags
+    B. Leads
+    C. Is in phase with
+    D. Equals
+
+56. The impedance of an inductor (XL) is given by:
+    A. j * omega * L
+    B. 1 / (j * omega * L)
+    C. omega * C
+    D. R + L
+
+57. The impedance of a capacitor (XC) in rectangular form is:
+    A. j * omega * C
+    B. -j / (omega * C)
+    C. j * omega * L
+    D. omega * C
+
+58. Apparent Power (S) is measured in:
+    A. Watts (W)
+    B. Volt-Amperes Reactive (VAR)
+    C. Volt-Amperes (VA)
+    D. Joules (J)
+
+59. Real Power (P) is calculated as:
+    A. VI sin(theta)
+    B. VI cos(theta)
+    C. VI
+    D. I^2 Z
+
+60. Power Factor is defined as the cosine of the angle between:
+    A. Current and Resistance
+    B. Voltage and Current
+    C. Power and Energy
+    D. Resistance and Reactance
+
+61. A circuit has a resistance of 3 Ohms and inductive reactance of 4 Ohms in series. What is the magnitude of the impedance?
+    A. 7 Ohms
+    B. 1 Ohm
+    C. 5 Ohms
+    D. 12 Ohms
+
+62. At Series Resonance, the net reactance of the circuit is:
+    A. Maximum
+    B. Minimum
+    C. Zero
+    D. Infinite
+
+63. At Series Resonance, the circuit impedance is:
+    A. Zero
+    B. Infinite
+    C. Equal to Resistance (R)
+    D. Equal to Reactance (X)
+
+64. The formula for resonant frequency (fr) in a series RLC circuit is:
+    A. 1 / (2 * pi * sqrt(LC))
+    B. 1 / (sqrt(LC))
+    C. 2 * pi * sqrt(LC)
+    D. 1 / (2 * pi * RC)
+
+65. In a parallel LC tank circuit at resonance, the impedance is:
+    A. Minimum (ideally zero)
+    B. Maximum (ideally infinite)
+    C. Equal to R
+    D. Negative
+
+66. The Q-factor (Quality Factor) of a series resonant circuit is given by:
+    A. R / XL
+    B. XL / R
+    C. R / Z
+    D. P / S
+
+67. Bandwidth (BW) is related to resonant frequency (fr) and Q-factor by:
+    A. BW = fr * Q
+    B. BW = fr / Q
+    C. BW = Q / fr
+    D. BW = fr - Q
+
+68. If the Power Factor is 1 (unity), the load is:
+    A. Purely Inductive
+    B. Purely Capacitive
+    C. Purely Resistive
+    D. Resonant
+
+69. Reactive Power (Q) is given by:
+    A. VI cos(theta)
+    B. VI sin(theta)
+    C. I^2 R
+    D. V^2 / R
+
+70. Power Factor Correction involves connecting a _____ in parallel with an inductive load.
+    A. Resistor
+    B. Inductor
+    C. Capacitor
+    D. Diode
+
+71. A phasor represents a sinusoidal quantity by its:
+    A. Magnitude and Frequency
+    B. Magnitude and Phase Angle
+    C. Frequency and Phase Angle
+    D. Real part only
+
+72. What is the complex conjugate of Z = 3 + j4?
+    A. 3 + j4
+    B. 3 - j4
+    C. -3 - j4
+    D. 4 + j3
+
+73. In a Two-Port Network, parameters that relate voltage and current at input/output ports using Impedance are called:
+    A. Z-parameters
+    B. Y-parameters
+    C. h-parameters
+    D. ABCD-parameters
+
+74. Y-parameters are also known as:
+    A. Open-circuit impedance parameters
+    B. Short-circuit admittance parameters
+    C. Hybrid parameters
+    D. Transmission parameters
+
+75. Which two-port parameters are used for transmission lines and cascading networks?
+    A. Z-parameters
+    B. h-parameters
+    C. ABCD (T) parameters
+    D. g-parameters
+
+76. The Transfer Function H(s) is the ratio of:
+    A. Input to Output
+    B. Output to Input (in Laplace domain)
+    C. Current to Voltage
+    D. Voltage to Power
+
+77. A Low Pass Filter (LPF) allows frequencies:
+    A. Above the cutoff frequency
+    B. Below the cutoff frequency
+    C. Within a specific band
+    D. Outside a specific band
+
+78. In an R-C Low Pass Filter, the cutoff frequency (fc) is:
+    A. 1 / (2 * pi * RC)
+    B. 1 / (RC)
+    C. 2 * pi * RC
+    D. R/C
+
+79. If v(t) = 100 sin(377t + 30 deg) and i(t) = 5 sin(377t - 30 deg), what is the phase difference?
+    A. 0 degrees
+    B. 30 degrees
+    C. 60 degrees
+    D. 90 degrees
+
+80. Calculate the average power if V = 10 angle 0 and I = 2 angle 60.
+    A. 20 W
+    B. 10 W
+    C. 5 W
+    D. 17.32 W
+
+81. An admittance Y = 0.1 + j0.2 Siemens. What is the conductance?
+    A. 0.2 S
+    B. 0.1 S
+    C. 0.3 S
+    D. 0.02 S
+
+82. In a series RLC circuit, if XL > XC, the circuit behaves as:
+    A. Resistive
+    B. Inductive
+    C. Capacitive
+    D. Resonant
+
+83. The voltage across the inductor in a series RLC circuit at resonance can be:
+    A. Greater than the source voltage (Voltage Magnification)
+    B. Less than the source voltage
+    C. Equal to zero
+    D. Negative
+
+84. The current in a parallel LC circuit at resonance is:
+    A. Maximum
+    B. Minimum
+    C. Infinite
+    D. Equal to V/R
+
+85. Admittance is the reciprocal of:
+    A. Resistance
+    B. Reactance
+    C. Impedance
+    D. Conductance
+
+86. Susceptance (B) is the imaginary part of:
+    A. Impedance
+    B. Admittance
+    C. Resistance
+    D. Conductance
+
+87. If a load is ZL = 10 + j10, for maximum power transfer in an AC circuit, the source impedance ZS should be:
+    A. 10 + j10
+    B. 10 - j10 (Conjugate)
+    C. 10
+    D. 0
+
+88. What is the phase relation between voltage across a resistor and current through it?
+    A. In phase
+    B. 90 degrees out of phase
+    C. 180 degrees out of phase
+    D. 45 degrees out of phase
+
+89. A High Pass Filter acts as a(n) _____ circuit at very high frequencies.
+    A. Open
+    B. Short (passes signal)
+    C. Integrator
+    D. Attenuator
+
+90. Ideally, a Transfer Function pole on the right half of the s-plane indicates:
+    A. Stability
+    B. Instability
+    C. Oscillation
+    D. Damping
+
+91. Hybrid (h) parameters are widely used for analyzing:
+    A. Transformers
+    B. Transistor circuits (BJT)
+    C. Transmission Lines
+    D. Passive filters
+
+92. The unit of Reactance is:
+    A. Farad
+    B. Henry
+    C. Ohm
+    D. Siemens
+
+93. For a balanced 3-phase Delta connection, the Line Voltage (VL) is:
+    A. Equal to Phase Voltage (Vph)
+    B. sqrt(3) * Vph
+    C. Vph / sqrt(3)
+    D. 3 * Vph
+
+94. For a balanced 3-phase Wye (Star) connection, the Line Current (IL) is:
+    A. Equal to Phase Current (Iph)
+    B. sqrt(3) * Iph
+    C. Iph / sqrt(3)
+    D. 3 * Iph
+
+95. The total power in a balanced 3-phase system is:
+    A. 3 * VL * IL * cos(theta)
+    B. sqrt(3) * VL * IL * cos(theta)
+    C. VL * IL * cos(theta)
+    D. 3 * Vph * IL
+
+96. In an AC circuit, the ratio of Real Power (kW) to Apparent Power (kVA) is:
+    A. Form Factor
+    B. Peak Factor
+    C. Power Factor
+    D. Q Factor
+
+97. If an AC voltage v = 300 sin(100*pi*t) is applied, what is the frequency?
+    A. 100 Hz
+    B. 60 Hz
+    C. 50 Hz
+    D. 300 Hz
+
+98. A "Tank Circuit" refers to:
+    A. Series RLC
+    B. Parallel LC
+    C. Voltage Divider
+    D. Bridge Rectifier
+
+99. Selectivity of a resonant circuit is directly proportional to:
+    A. Bandwidth
+    B. Resistance
+    C. Q-factor
+    D. Source voltage
+
+100. In a series RLC circuit, if you increase the resistance, the Bandwidth:
+    A. Increases (becomes wider/less selective)
+    B. Decreases
+    C. Remains constant
+    D. Becomes zero
+
+---
+ANSWER KEY
+---
+
+Part 1: DC Circuits
+1. C | 2. B | 3. C | 4. B | 5. C
+6. B | 7. B | 8. B | 9. A | 10. B
+11. A | 12. B | 13. B | 14. B | 15. C
+16. A | 17. B | 18. B | 19. B | 20. A
+21. C | 22. A | 23. B | 24. B | 25. A
+26. C | 27. A | 28. B | 29. B | 30. A
+31. C | 32. B | 33. A | 34. C | 35. B
+36. A | 37. B | 38. C | 39. B | 40. A
+41. B | 42. A | 43. B | 44. C | 45. B
+46. B | 47. A | 48. A | 49. C | 50. B
+
+Part 2: AC Circuits
+51. A | 52. B | 53. D | 54. B | 55. A
+56. A | 57. B | 58. C | 59. B | 60. B
+61. C | 62. C | 63. C | 64. A | 65. B
+66. B | 67. B | 68. C | 69. B | 70. C
+71. B | 72. B | 73. A | 74. B | 75. C
+76. B | 77. B | 78. A | 79. C | 80. B
+81. B | 82. B | 83. A | 84. B | 85. C
+86. B | 87. B | 88. A | 89. B | 90. B
+91. B | 92. C | 93. A | 94. A | 95. B
+96. C | 97. C | 98. B | 99. C | 100. A
