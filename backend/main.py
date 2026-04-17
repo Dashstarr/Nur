@@ -6,11 +6,25 @@ import uuid
 import os
 import shutil
 
+import cloudinary
+import cloudinary.uploader
+import cloudinary.api
+from dotenv import load_dotenv
+
 import models
 import schemas
 from database import engine, get_db
 
-# Create uploads directory
+load_dotenv()
+
+cloudinary.config(
+  cloud_name = os.getenv('CLOUDINARY_CLOUD_NAME'),
+  api_key = os.getenv('CLOUDINARY_API_KEY'),
+  api_secret = os.getenv('CLOUDINARY_API_SECRET'),
+  secure = True
+)
+
+# Create uploads directory (kept as fallback for the static mount)
 os.makedirs("uploads", exist_ok=True)
 
 models.Base.metadata.create_all(bind=engine)
@@ -22,7 +36,11 @@ app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], # For MVP
+    allow_origins=[
+        "http://localhost:5173",
+        "http://localhost:3000",
+        "*"  # Fallback for dynamic Vercel / Netlify domains in MVP. Note: In production, explicitly list allowed frontend domains.
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -136,16 +154,17 @@ def upload_resource(room_id: int, file: UploadFile = File(...), db: Session = De
     if not db_room:
         raise HTTPException(status_code=404, detail="Room not found")
         
-    unique_filename = f"{uuid.uuid4().hex}_{file.filename}"
-    file_path = os.path.join("uploads", unique_filename)
-    
-    with open(file_path, "wb") as buffer:
-        shutil.copyfileobj(file.file, buffer)
+    try:
+        # Uploading directly to Cloudinary
+        result = cloudinary.uploader.upload(file.file, resource_type="auto", folder=f"nur_resources/room_{room_id}")
+        file_url = result.get("secure_url")
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Cloudinary upload failed: {str(e)}")
         
     db_resource = models.Resource(
         room_id=room_id,
         filename=file.filename,
-        file_url=f"/uploads/{unique_filename}"
+        file_url=file_url
     )
     db.add(db_resource)
     db.commit()

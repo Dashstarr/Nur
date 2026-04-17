@@ -101,7 +101,7 @@ export default function Resources({ roomId }) {
                 </div>
                 <div className="mt-auto pt-4 border-t border-gray-50 flex">
                   <a
-                    href={`${API_URL}${resource.file_url}`}
+                    href={resource.file_url.startsWith('http') ? resource.file_url : `${API_URL}${resource.file_url}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-1 items-center justify-center px-4 py-2.5 bg-gray-50 group-hover:bg-indigo-50 text-gray-700 group-hover:text-indigo-700 text-sm font-bold rounded-lg transition-colors border border-transparent group-hover:border-indigo-100"

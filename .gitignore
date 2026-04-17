@@ -1,0 +1,24 @@
+# Environments
+.env
+.env.local
+.env.development
+*.env
+
+# Python
+**/venv/
+**/__pycache__/
+**/*.pyc
+backend/nur.db
+*.sqlite3
+
+# Node / Frontend
+**/node_modules/
+frontend/dist/
+frontend/build/
+
+# Local uploads
+backend/uploads/
+
+# OS generated files
+.DS_Store
+Thumbs.db
