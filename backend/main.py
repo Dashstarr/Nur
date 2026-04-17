@@ -39,7 +39,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://localhost:3000",
-        "*"  # Fallback for dynamic Vercel / Netlify domains in MVP. Note: In production, explicitly list allowed frontend domains.
+        "https://nur-pi.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
