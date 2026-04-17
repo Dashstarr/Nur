@@ -5,7 +5,7 @@ import axios from 'axios';
 import DiscussionBoard from '../components/DiscussionBoard';
 import Resources from '../components/Resources';
 
-const API_URL = "http://localhost:8000";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 export default function Room({ currentUser }) {
   const { joinCode } = useParams();
